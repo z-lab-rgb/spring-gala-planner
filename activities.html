@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="温尼伯近期活动搜索演示页。">
+  <title>温尼伯活动搜索 · UMCSSA</title><link rel="stylesheet" href="styles.css"><script src="activities.js" defer></script>
+</head>
+<body>
+  <div class="activity-shell">
+    <header class="activity-header"><a class="activity-brand" href="index.html"><span class="brand-mark" aria-hidden="true">中</span><span><strong>UMCSSA</strong><small>春晚筹备工作台</small></span></a><a class="button button-outline" href="index.html">返回筹备工作台</a></header>
+    <section class="activity-intro"><span class="eyebrow">社区活动探索</span><h1>温尼伯活动搜索</h1><p>按日期、兴趣和预算找活动。支持中文和英文。以下活动是静态演示内容，时间与名额请以主办方页面为准。</p></section>
+    <section class="activity-search" aria-label="活动筛选"><label for="activity-query">你想找什么活动？</label><input id="activity-query" type="search" placeholder="例如：艺术、亲子、户外活动"><div class="activity-filters"><label>开始日期<input id="date-from" type="date"></label><label>结束日期<input id="date-to" type="date"></label><label class="check-line"><input id="free-only" type="checkbox">仅看免费</label><button class="button button-dark" id="clear-filters" type="button">清除筛选</button></div></section>
+    <div class="section-head"><div><h2>近期推荐</h2><p>静态示例活动；日期已按原参考页面保存</p></div><span class="tag">演示数据</span></div>
+    <section id="event-grid" class="event-grid" aria-live="polite"></section>
+    <p class="event-notice">实时日历未接入。本页不会查询、跟踪或预订活动。活动时间、票价和名额以主办方页面为准。</p>
+  </div>
+</body>
+</html>
